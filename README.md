@@ -1,6 +1,6 @@
-# 📊 Power BI Data Analysis & Visualization Portfolio
+# 📊 Power BI Data Analysis & Visualization Repo
 
-This portfolio contains **distinct Power BI reports** developed to master the end-to-end **business intelligence workflow**.  
+This repository contains **distinct Power BI reports** developed to master the end-to-end **business intelligence workflow**.  
 The projects demonstrate skills in **data transformation, modeling, DAX, visualization, and interactive dashboard design** using business datasets from **AdventureWorks, Wide World Importers, Contoso, and a Customer Churn dataset**.
 
 ---
