@@ -1,7 +1,7 @@
 # 📊 Power BI Data Analysis & Visualization Portfolio
 
 This portfolio contains **distinct Power BI reports** developed to master the end-to-end **business intelligence workflow**.  
-The projects demonstrate skills in **data transformation, modeling, DAX, visualization, and interactive dashboard design** using business datasets from **AdventureWorks, Wide World Importers, and Contoso**.
+The projects demonstrate skills in **data transformation, modeling, DAX, visualization, and interactive dashboard design** using business datasets from **AdventureWorks, Wide World Importers, Contoso, and a Customer Churn dataset**.
 
 ---
 
@@ -27,6 +27,13 @@ The projects demonstrate skills in **data transformation, modeling, DAX, visuali
 
 ---
 
+### 4. **Customer Churn Dataset (Telecommunications)**  
+   - **Source**: Databel - `Data.csv`  
+   - **Key Features**: Customer demographics, usage patterns, contract details, churn labels and reasons  
+   - **Business Focus**: Customer retention analysis, churn prediction, service usage patterns, contract impact on churn  
+
+---
+
 ## 🛠️ Technical Projects & Skills Demonstrated
 
 ### 🔹 Data Preparation & ETL  
@@ -43,11 +50,11 @@ The projects demonstrate skills in **data transformation, modeling, DAX, visuali
 - **Applying_Advanced_Filtering**: Used CALCULATE, FILTER, time intelligence for advanced filtering.  
 
 ### 🔹 Visualization Design  
-- **Card_Viz**: cards for key metrics.  
+- **Card_Viz**: KPI cards for key metrics.  
 - **Table_Chart**: Table & matrix visuals for granular analysis.  
-- **Making_Maps**: Using maps for Geographic analysis. 
-- **Changing_Visuals**: Experimented with bar, line, scatter, and pie charts.
-- **Slicers**: used slicers for better visualization and insights and filtering.
+- **Making_Maps**: Used maps for geographic analysis.  
+- **Changing_Visuals**: Experimented with bar, line, scatter, and pie charts.  
+- **Slicers**: Used slicers for better visualization, insights, and filtering.  
 
 ### 🔹 Dashboard Interactivity  
 - **Adding_A_Filter**: Implemented slicers, timeline filters, hierarchy filters.  
@@ -59,7 +66,7 @@ The projects demonstrate skills in **data transformation, modeling, DAX, visuali
 - **Editing_Properties**: Enhanced visual & page properties for better usability.  
 
 ### 🔹 End-to-End Project  
-- **Analyzing Customer Churn Project**: Full pipeline from data loading → modeling → dashboard → insights.  
+- **Analyzing Customer Churn Project**: Full pipeline from data loading → modeling → dashboard → insights using the telecommunications churn dataset.  
 
 ---
 
@@ -67,6 +74,6 @@ The projects demonstrate skills in **data transformation, modeling, DAX, visuali
 
 - **Tools**: Power BI Desktop, Power Query, DAX  
 - **Skills**: ETL Processes, Data Modeling, KPI Design, Interactive Dashboards, Business Intelligence Reporting  
-- **Domains**: Sales Analytics, Financial Planning, Supply Chain Management, Customer Analytics  
+- **Domains**: Sales Analytics, Financial Planning, Supply Chain Management, Customer Analytics, Telecommunications Churn Analysis  
 
 ---
